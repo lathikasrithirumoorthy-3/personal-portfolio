@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyPortfolio<span>.</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="home-content">
+            <h3>Hello, I'm</h3>
+            <h1>Lathikasri</h1>
+            <h2>Computer Science Engineering Student</h2>
+
+            <p>
+                Passionate about technology, creativity and innovation.
+                Exploring the world of programming and building
+                creative digital experiences.
+            </p>
+
+            <a href="#about" class="btn">Explore More</a>
+        </div>
+
+        <div class="profile">
+            <div class="circle">
+                <span>LS</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h1 class="heading">About <span>Me</span></h1>
+
+        <div class="about-content">
+            <h2>Aspiring Software Developer</h2>
+
+            <p>
+                I am a first-year Computer Science and Engineering
+                student with a strong interest in technology and
+                problem-solving. I enjoy learning new skills,
+                exploring innovative ideas and improving my
+                technical knowledge.
+            </p>
+
+            <p>
+                My goal is to become a skilled software professional
+                and create meaningful solutions through technology.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <h1 class="heading">My <span>Skills</span></h1>
+
+        <div class="skill-container">
+
+            <div class="skill-box">
+                <h2>HTML</h2>
+                <p>Building structured web pages.</p>
+            </div>
+
+            <div class="skill-box">
+                <h2>CSS</h2>
+                <p>Designing attractive websites.</p>
+            </div>
+
+            <div class="skill-box">
+                <h2>Python</h2>
+                <p>Learning programming fundamentals.</p>
+            </div>
+
+            <div class="skill-box">
+                <h2>Communication</h2>
+                <p>Sharing ideas and working with teams.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <h1 class="heading">My <span>Education</span></h1>
+
+        <div class="education-box">
+            <h2>B.E. Computer Science and Engineering</h2>
+            <h3>Velalar College of Engineering and Technology</h3>
+            <p>2026 – Present</p>
+            <p>Currently pursuing First Year CSE.</p>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h1 class="heading">My <span>Projects</span></h1>
+
+        <div class="project-container">
+
+            <div class="project-box">
+                <h2>Personal Portfolio</h2>
+                <p>
+                    A personal website designed using HTML and CSS
+                    to showcase my profile and skills.
+                </p>
+            </div>
+
+            <div class="project-box">
+                <h2>Creative Web Design</h2>
+                <p>
+                    Exploring modern website layouts and
+                    creative user interface designs.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h1 class="heading">Contact <span>Me</span></h1>
+
+        <p>Let's connect and share ideas!</p>
+
+        <div class="contact-info">
+            <p>Email: yourmail@example.com</p>
+            <p>Location: Tamil Nadu, India</p>
+        </div>
+
+        <a href="mailto:yourmail@example.com" class="btn">
+            Get In Touch
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Lathikasri | Personal Portfolio Website</p>
+        <p>Designed with HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
